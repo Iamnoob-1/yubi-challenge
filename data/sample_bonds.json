@@ -1,0 +1,27 @@
+{
+  "bonds": [
+    {"id": "UST-2Y", "issue_date": "2025-01-15", "maturity_date": "2027-01-15",
+     "coupon_rate": 0.0425, "frequency": 2, "day_count": "ACT/ACT ISDA",
+     "bdc": "Following"},
+    {"id": "UST-5Y", "issue_date": "2024-01-15", "maturity_date": "2029-01-15",
+     "coupon_rate": 0.0475, "frequency": 2, "day_count": "ACT/ACT ISDA",
+     "bdc": "Following"},
+    {"id": "UST-10Y", "issue_date": "2023-05-15", "maturity_date": "2033-05-15",
+     "coupon_rate": 0.0375, "frequency": 2, "day_count": "ACT/ACT ISDA",
+     "bdc": "Following",
+     "calendar": {"name": "US-Fed", "holidays": ["2026-07-03", "2026-12-25"]}},
+    {"id": "CORP-A-7Y", "issue_date": "2024-03-01", "maturity_date": "2031-03-01",
+     "coupon_rate": 0.0650, "frequency": 2, "day_count": "30/360 US",
+     "bdc": "ModifiedFollowing"},
+    {"id": "CORP-B-3Y-Q", "issue_date": "2025-02-28", "maturity_date": "2028-02-29",
+     "coupon_rate": 0.0725, "frequency": 4, "day_count": "ACT/360",
+     "bdc": "ModifiedFollowing", "end_of_month": true},
+    {"id": "ZCB-5Y", "issue_date": "2025-01-15", "maturity_date": "2030-01-15",
+     "coupon_rate": 0.0, "frequency": 0},
+    {"id": "STUB-SHORT", "issue_date": "2025-11-20", "maturity_date": "2028-05-15",
+     "coupon_rate": 0.0550, "frequency": 2, "day_count": "ACT/365F"},
+    {"id": "MUNI-30Y", "issue_date": "2024-06-15", "maturity_date": "2054-06-15",
+     "coupon_rate": 0.0400, "frequency": 2, "day_count": "30/360 US",
+     "face_value": 1000.0}
+  ]
+}

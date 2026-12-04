@@ -1,0 +1,17 @@
+{
+  "settlement": "2026-01-15",
+  "succeeded": 8,
+  "failed": 0,
+  "cache_hits": 0,
+  "cache_misses": 8,
+  "results": [
+    {"id": "UST-2Y", "dirty": 101.0880344304, "clean": 101.0880344304, "accrued": 0.0000000000},
+    {"id": "UST-5Y", "dirty": 104.4384550725, "clean": 104.4384550725, "accrued": 0.0000000000},
+    {"id": "UST-10Y", "dirty": 102.6815584055, "clean": 102.0548460767, "accrued": 0.6267123288},
+    {"id": "CORP-A-7Y", "dirty": 117.3964152351, "clean": 114.9769707907, "accrued": 2.4194444444},
+    {"id": "CORP-B-3Y-Q", "dirty": 109.5609001277, "clean": 108.6345112388, "accrued": 0.9263888889},
+    {"id": "ZCB-5Y", "dirty": 87.8653804861, "clean": 87.8653804861, "accrued": 0.0000000000},
+    {"id": "STUB-SHORT", "dirty": 106.0725915537, "clean": 105.2287559372, "accrued": 0.8438356164},
+    {"id": "MUNI-30Y", "dirty": 1064.8675026549, "clean": 1061.5341693216, "accrued": 3.3333333333}
+  ]
+}

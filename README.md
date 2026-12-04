@@ -199,3 +199,21 @@ yubi-challenge/
 - The dashboard is a static viewer of engine-generated JSON (no live pricing
   server): refresh data with `scripts/gen_dashboard_data.sh` after changing
   inputs. Node dependencies are pinned via `dashboard/package-lock.json`.
+
+## Submission freeze procedure
+
+A git commit cannot contain its own SHA, so the frozen target commit and the
+SUBMISSION.md header are reconciled with a two-commit plan:
+
+1. `FREEZE` — code-complete commit (engine, tests, benchmarks, docs, dashboard).
+   Nothing changes after this commit.
+2. `META` — metadata-only child commit that fills SUBMISSION.md's header
+   (name, institution/roll, repository URL, and Target Commit Hash = FREEZE's
+   SHA). It touches SUBMISSION.md only.
+
+The SHA submitted to the coordinator is `FREEZE`; SUBMISSION.md at HEAD (`META`)
+records it explicitly, and checking out `FREEZE` yields the complete evaluated
+codebase. Per the assignment PDF: submit the repo link and frozen SHA to the
+campus coordinator before Sunday 5:00 PM IST; the repo must be public, or
+private with access granted to the designated reviewer handles; no commits to
+the submitted branch after the cutoff.

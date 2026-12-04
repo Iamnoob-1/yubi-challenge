@@ -94,6 +94,23 @@ bondcore elasticity --q-ref Q --p-ref P --elasticity E [--shocks "-0.05,0.05"]
 bondcore_bench --sizes 1000,10000,100000,1000000 --workers 1,4 --reps 5 --out results.json
 ```
 
+## Dashboard (optional demo UI)
+
+A React + TypeScript dashboard lives in `dashboard/`. It consumes only
+genuine engine output: `scripts/gen_dashboard_data.sh` runs the engine
+(`bondcore analyze`, `bondcore elasticity`) and the benchmark harness and
+writes the JSON files the UI loads.
+
+```
+bash scripts/gen_dashboard_data.sh        # regenerate data from the engine
+cd dashboard && npm ci && npm run build   # or: npm run dev
+```
+
+Shows: pricing results with risk analytics, per-bond price-vs-yield curves,
+cash-flow schedules, the yield curve, demand-elasticity scenarios, and the
+measured benchmark table. The engine builds, tests, prices and benchmarks with
+no dependency on the dashboard, and `make run` does not touch it.
+
 ## Testing
 
 ```
@@ -179,6 +196,6 @@ yubi-challenge/
 - Benchmarks above are from a 1-vCPU sandbox; parallel scaling claims are
   limited accordingly (see SUBMISSION.md §7).
 - Docker build not executed in the sandbox (no daemon); statically verified.
-- The optional React dashboard was deliberately not built: core engine, tests,
-  benchmarks and documentation were prioritised per the assignment's own
-  ordering.
+- The dashboard is a static viewer of engine-generated JSON (no live pricing
+  server): refresh data with `scripts/gen_dashboard_data.sh` after changing
+  inputs. Node dependencies are pinned via `dashboard/package-lock.json`.

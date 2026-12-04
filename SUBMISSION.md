@@ -33,9 +33,11 @@ command runs demand scenarios. Key trade-offs:
 
 ## 3. User Interface Design
 
-CLI (`bondcore price|elasticity`), documented JSON/CSV schemas, sample data and
-captured outputs in `examples/`. A web dashboard was deliberately deferred; the
-engine is complete and testable without it.
+CLI (`bondcore price|elasticity|analyze`) plus a React/TypeScript dashboard
+(`dashboard/`) that displays pricing results, price-vs-yield curves, cash-flow
+schedules, the yield curve, demand scenarios and measured benchmarks. The
+dashboard consumes only engine-generated JSON (`scripts/gen_dashboard_data.sh`)
+— no hardcoded results — and the engine is fully usable without it.
 
 ## 4. System Architecture & Technical Approach
 

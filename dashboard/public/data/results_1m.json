@@ -1,0 +1,16 @@
+{
+  "benchmark": "bondcore flat-yield batch pricing",
+  "seed": 20260115,
+  "reps": 1,
+  "settlement": "2026-01-15",
+  "flat_yield": 0.05,
+  "runs": [
+    {"size": 1000000, "workers": 1,
+     "cold_total_ms": 26269.460, "cold_throughput_bps": 38067.0,
+     "cold_p50_us": 15.973, "cold_p95_us": 89.150, "cold_p99_us": 130.349,
+     "steady_median_total_ms": 11587.194, "steady_throughput_bps": 86302.2,
+     "steady_p50_us": 8.567, "steady_p95_us": 27.893, "steady_p99_us": 32.391,
+     "rss_after_kb": 431192}
+  ],
+  "rss_start_kb": 3492
+}

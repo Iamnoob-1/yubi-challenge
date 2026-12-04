@@ -191,6 +191,14 @@ under one flat rate; it is a quoting convention, not a forecast.
     field to `Bond`; in `accrued_interest`, when settlement is within the
     ex-dividend window before a coupon, subtract the full coupon from dirty
     (rebate accrued). Tests: boundary days around the coupon date.
+53. **Why is the dashboard a static consumer of JSON instead of a pricing
+    server?** The mandate says avoid unnecessary services. `bondcore analyze`
+    emits everything the UI needs; the engine stays dependency-free, and a
+    reviewer can regenerate every displayed number with one script.
+54. **How do you know the dashboard shows genuine engine output?**
+    `scripts/gen_dashboard_data.sh` is the only producer of
+    `dashboard/public/data/*.json`; the UI has no embedded numbers. Change a
+    sample bond, rerun the script, and the UI changes.
 
 ## Likely live-modification tasks
 

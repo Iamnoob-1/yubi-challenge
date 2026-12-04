@@ -1,0 +1,62 @@
+{
+ "model": "isoelastic",
+ "q_ref": 1000.0,
+ "p_ref": 98.5,
+ "elasticity": 1.2,
+ "scenarios": [
+  {
+   "shock_pct": -10.0,
+   "price": 88.65,
+   "quantity": 1134.772986,
+   "qty_change_pct": 13.477299
+  },
+  {
+   "shock_pct": -5.0,
+   "price": 93.575,
+   "quantity": 1063.485747,
+   "qty_change_pct": 6.348575
+  },
+  {
+   "shock_pct": -2.0,
+   "price": 96.53,
+   "quantity": 1024.539506,
+   "qty_change_pct": 2.453951
+  },
+  {
+   "shock_pct": -1.0,
+   "price": 97.515,
+   "quantity": 1012.133423,
+   "qty_change_pct": 1.213342
+  },
+  {
+   "shock_pct": 0.0,
+   "price": 98.5,
+   "quantity": 1000.0,
+   "qty_change_pct": 0.0
+  },
+  {
+   "shock_pct": 1.0,
+   "price": 99.485,
+   "quantity": 988.130607,
+   "qty_change_pct": -1.186939
+  },
+  {
+   "shock_pct": 2.0,
+   "price": 100.47,
+   "quantity": 976.516968,
+   "qty_change_pct": -2.348303
+  },
+  {
+   "shock_pct": 5.0,
+   "price": 103.425,
+   "quantity": 943.132783,
+   "qty_change_pct": -5.686722
+  },
+  {
+   "shock_pct": 10.0,
+   "price": 108.35,
+   "quantity": 891.925905,
+   "qty_change_pct": -10.807409
+  }
+ ]
+}

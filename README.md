@@ -111,6 +111,56 @@ cash-flow schedules, the yield curve, demand-elasticity scenarios, and the
 measured benchmark table. The engine builds, tests, prices and benchmarks with
 no dependency on the dashboard, and `make run` does not touch it.
 
+## Screenshots
+
+All captures are genuine runs of this repository.
+
+### Command line
+
+Pricing the sample bond set against the sample curve (`bondcore price`):
+
+![CLI pricing run](docs/screenshots/bondcore_cli_pricing.png)
+
+Test suite (72 tests, GoogleTest):
+
+![Tests passing](docs/screenshots/bondcore_tests.png)
+
+Benchmark harness, real measurements on 1 vCPU (`bondcore_bench`):
+
+![Benchmarks](docs/screenshots/bondcore_benchmarks.png)
+
+### Dashboard walkthrough
+
+Step 1 — build the data from the engine and start the UI:
+
+```
+bash scripts/gen_dashboard_data.sh
+cd dashboard && npm ci && npm run dev
+```
+
+The landing view shows the pricing results for every sample bond (dirty,
+clean, accrued, YTM, duration, convexity, DV01), the yield curve the engine
+discounted from, and the price-vs-yield curve of the selected bond:
+
+![Dashboard landing view](docs/screenshots/dashboard_top.png)
+
+Step 2 — pick a different bond from the selector above the price-vs-yield
+chart. The chart and the cash-flow schedule below it switch to that bond
+(here CORP-B-3Y-Q). The curve is monotone decreasing in yield, one of the
+enforced system invariants:
+
+![Selecting a bond](docs/screenshots/dashboard_bond.png)
+
+Step 3 — scroll down for the cash-flow schedule of the selected bond, the
+demand-elasticity scenarios (quantity response to price shocks), and the
+measured benchmark table and bars:
+
+![Schedules, elasticity and benchmarks](docs/screenshots/dashboard_bottom.png)
+
+Every number shown comes from JSON produced by `bondcore analyze`,
+`bondcore elasticity` and `bondcore_bench`; regenerate it any time with
+`scripts/gen_dashboard_data.sh`.
+
 ## Testing
 
 ```

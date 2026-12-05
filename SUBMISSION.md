@@ -1,7 +1,7 @@
 Submission Header: Problem 1 – High-Precision Bond Pricing Engine
-Candidate Name: [Full Name]
-Institution & Roll Identifier: [College Name | Roll Number]
-GitHub Repository Link: [URL]
+Candidate Name: Rishmeet Singh
+Institution & Roll Identifier: [College Name] | 23BCE1494
+GitHub Repository Link: https://github.com/Iamnoob-1/yubi-challenge
 Target Commit Hash: supplied in the submission form/message to the campus
 coordinator, not in this file (a git commit cannot contain its own hash).
 The submitted SHA is the final commit of this repository, which contains this

@@ -1,6 +1,6 @@
 Submission Header: Problem 1 – High-Precision Bond Pricing Engine
 Candidate Name: Rishmeet Singh
-Institution & Roll Identifier: [College Name] | 23BCE1494
+Institution & Roll Identifier: VIT Chennai | 23BCE1494
 GitHub Repository Link: https://github.com/Iamnoob-1/yubi-challenge
 Target Commit Hash: supplied in the submission form/message to the campus
 coordinator, not in this file (a git commit cannot contain its own hash).
